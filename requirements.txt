@@ -1,0 +1,10 @@
+psycopg2-binary>=2.9.9
+requests>=2.31.0
+pandas>=2.1.0
+numpy>=1.26.0
+python-dotenv>=1.0.0
+APScheduler>=3.10.4
+streamlit>=1.35.0
+plotly>=5.21.0
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
